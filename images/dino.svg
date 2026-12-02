@@ -14,5 +14,5 @@
 <circle cx="258" cy="78" r="8" fill="#fff"/><circle cx="260" cy="78" r="4" fill="#000"/>
 <path d="M215 175 l18 8 M218 185 l15 10" stroke="#2d7a38" stroke-width="6" stroke-linecap="round"/>
 <path d="M135 145 l10 -15 l10 15 M160 140 l10 -15 l10 15 M185 150 l10 -12 l8 15" fill="#2d7a38"/>
-<text x="250" y="45" font-family="Arial Black, sans-serif" font-size="32" fill="#c0392b">RAAAAAA</text>
+<text x="390" y="45" text-anchor="end" font-family="Arial Black, sans-serif" font-size="30" fill="#c0392b">RAAAAAA</text>
 </svg>
