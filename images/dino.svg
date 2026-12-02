@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+<rect width="400" height="300" fill="#bfe6ff"/>
+<rect y="250" width="400" height="50" fill="#7cc46a"/>
+<path d="M60 200 Q30 190 20 215 Q60 215 95 205 Z" fill="#3fa34d"/>
+<ellipse cx="150" cy="190" rx="75" ry="50" fill="#3fa34d"/>
+<rect x="115" y="225" width="22" height="35" rx="6" fill="#3fa34d"/>
+<rect x="165" y="225" width="22" height="35" rx="6" fill="#3fa34d"/>
+<path d="M190 170 Q215 120 230 95 L265 110 Q240 150 220 195 Z" fill="#3fa34d"/>
+<rect x="225" y="60" width="95" height="55" rx="18" fill="#3fa34d"/>
+<path d="M270 105 L325 105 Q320 135 285 130 Z" fill="#c0392b"/>
+<polygon points="275,105 282,105 278,114" fill="#fff"/>
+<polygon points="292,105 299,105 295,114" fill="#fff"/>
+<polygon points="309,105 316,105 312,114" fill="#fff"/>
+<circle cx="258" cy="78" r="8" fill="#fff"/><circle cx="260" cy="78" r="4" fill="#000"/>
+<path d="M215 175 l18 8 M218 185 l15 10" stroke="#2d7a38" stroke-width="6" stroke-linecap="round"/>
+<path d="M135 145 l10 -15 l10 15 M160 140 l10 -15 l10 15 M185 150 l10 -12 l8 15" fill="#2d7a38"/>
+<text x="250" y="45" font-family="Arial Black, sans-serif" font-size="32" fill="#c0392b">RAAAAAA</text>
+</svg>
